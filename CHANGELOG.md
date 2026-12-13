@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.7 — 2026-12-13
+
+- No more faint vertical lines through a held pedal at 4K: the bars overlap by 2 px instead of 1.5.
+
 ## 0.8.6 — 2026-09-25
 
 - Attract mode lasts one game session: it stays on through Escape/resume and is off again after a restart.

@@ -93,7 +93,7 @@ const PedalGraph = (function () {
      * overhangs the graph's clip on each side (pedalgraph.css, .pg-bar and .pg-strips). The
      * slot width the slopes are computed against is the strip's, not the graph's.
      */
-    const EDGE_PX = 1.5;
+    const EDGE_PX = 2;
     /**
      * Bars are laid out in whole slots here; the stylesheet widens each one a pixel and a
      * half to the LEFT (`.pg-bar`, a negative margin and matching padding), which is what
@@ -489,7 +489,7 @@ const PedalGraph = (function () {
     /**
      * Blank the bar that will be the incoming one after `slot`. It still holds a sample
      * from a window ago (or, for the spare, the live value from the last wrap), it sits
-     * just past the right edge, and bars are widened 1.5 px to the left: as the strip
+     * just past the right edge, and bars are widened 2 px to the left: as the strip
      * scrolls, that stale bar's left edge enters the last pixel of the graph before the
      * commit overwrites it, as a hairline at the right edge. The commit writes it whole.
      */

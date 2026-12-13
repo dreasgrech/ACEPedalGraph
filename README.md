@@ -131,5 +131,5 @@ Delete the folder `mods\uiresources\ACEUIAppLoader\pedalgraph` and the file `Vid
 ---
 
 <div align="center">
-<sub>Pedal Graph 0.8.6 · needs ACE UI App Loader 0.23.0 or newer</sub>
+<sub>Pedal Graph 0.8.7 · needs ACE UI App Loader 0.23.0 or newer</sub>
 </div>

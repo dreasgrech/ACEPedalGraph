@@ -191,6 +191,10 @@ Smooth scroll needs fractional positions; fractional positions need the widening
 the widening makes the teeth. Untried: a 1 px semi-transparent top border on each bar,
 sheared with it, as a soft edge -- a coin flip, and no help for the stutter.
 
+## 2 px, not 1.5 (2026-12-13)
+
+At 3840x2160 with the panel at scale 1.3, a held clutch showed a thin dark line through the fill every 50 bars (one fifth of the graph), in game only: the bars were all written full height (measured headless), so the gaps were the renderer's. Widening every bar 2 px instead of 1.5 (and the strips' overhang and `EDGE_PX` with it) removed them, tried live from the dev console; the spikes showed no larger teeth at 2 px. Same COHTML 1.61.0.3 as 0.9.1, so the lines were older than the game update; a fully pressed pedal is what made them obvious.
+
 ## The look
 
 Follows the stock HUD widgets so it reads as part of the game: a dark translucent

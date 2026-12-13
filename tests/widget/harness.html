@@ -340,8 +340,8 @@ window.ModelCurrentCar = { has_focused_car: true, gas_percent: 0.5, brake_percen
         ok(!has(root, "pg-nogrid"));
     });
 
-    t("the live edge: at a commit the next sample's bar is entirely past the right clip, the newest committed bar ends 1.5 px past it, and the wrapped twin ends 1.5 px before the left clip", function () {
-        // every bar is widened 1.5 px to the left, and the strip overhangs the graph by the
+    t("the live edge: at a commit the next sample's bar is entirely past the right clip, the newest committed bar ends 2 px past it, and the wrapped twin ends 2 px before the left clip", function () {
+        // every bar is widened 2 px to the left, and the strip overhangs the graph by the
         // same amount on both sides (pedalgraph.css), so neither widened edge is on screen:
         // the right one followed the raw live value and wobbled every frame
         clock.step(236000);
@@ -542,8 +542,8 @@ window.ModelCurrentCar = { has_focused_car: true, gas_percent: 0.5, brake_percen
         near(pct(bars[3][1].style.width), pct(bars[3][1].style.left), 1e-6, "one slot wide, laid out in whole slots");
         near(pct(bars[3][2 * N].style.left), 100, 1e-6, "the spare sits just past the second half"); near(pct(bars[3][2 * N].style.width), pct(bars[3][1].style.width), 1e-6, "one slot wide like the rest");
         const cs = getComputedStyle(bars[3][1]);
-        eq(cs.marginLeft, "-1.5px", "the stylesheet widens each bar 1.5 px to the LEFT, never into the slot at the left edge"); eq(cs.paddingRight, "1.5px", "and keeps its right edge where it was");
-        ok(bars[3][1].getBoundingClientRect().width >= 1.5, "so no painted bar is narrower than the overlap");
+        eq(cs.marginLeft, "-2px", "the stylesheet widens each bar 2 px to the LEFT, never into the slot at the left edge"); eq(cs.paddingRight, "2px", "and keeps its right edge where it was");
+        ok(bars[3][1].getBoundingClientRect().width >= 2, "so no painted bar is narrower than the overlap");
         settings.set("pedalgraph", S.weight, "normal");
     });
 
